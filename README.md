@@ -76,8 +76,8 @@ Hardware ↔ Software ↔ Experience
 ## Engineering pulse
 
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/activity/commit-city-mobile-44cfa78d7e26.svg" />
-  <img src="./assets/activity/commit-city-44cfa78d7e26.svg" alt="Engineering pulse: 2,147 commits across five public projects over the last 12 weeks. Daily activity shown as an isometric skyline." width="100%" />
+  <source media="(max-width: 600px)" srcset="./assets/activity/commit-city-mobile-99b920da5548.svg" />
+  <img src="./assets/activity/commit-city-99b920da5548.svg" alt="Engineering pulse: 2,285 commits across five public projects over the last 12 weeks. Daily activity shown as an isometric skyline." width="100%" />
 </picture>
 
 <details>
